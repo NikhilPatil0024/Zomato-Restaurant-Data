@@ -1,0 +1,824 @@
+{
+  "cleaning_report": {
+    "raw_rows": 9551,
+    "raw_cols": 21,
+    "cleaned_rows": 9551,
+    "cleaned_cols": 30,
+    "exact_duplicates_removed": 0,
+    "business_duplicates_removed": 0,
+    "missing_cuisines_filled": 9,
+    "zero_costs_replaced_with_nan": 18,
+    "zero_coordinates_replaced_with_nan": 499,
+    "unrated_restaurants": 2148,
+    "cities_standardized": 54,
+    "currencies_standardized": 122,
+    "constant_columns_dropped": [
+      "Switch to order menu"
+    ]
+  },
+  "eda": {
+    "overview": {
+      "total_restaurants": 9551,
+      "total_countries": 15,
+      "total_cities": 141,
+      "rated_count": 7403,
+      "unrated_count": 2148,
+      "unrated_pct": 22.49,
+      "raw_mean_rating": 2.666,
+      "rated_mean_rating": 3.44,
+      "rated_median_rating": 3.4,
+      "rated_std_rating": 0.552,
+      "rated_iqr_rating": 0.8,
+      "online_delivery_pct": 25.66,
+      "table_booking_pct": 12.12,
+      "median_votes_all": 31,
+      "median_votes_rated": 60,
+      "india_share_pct": 90.59
+    },
+    "rating_distribution": {
+      "rating_text_breakdown": [
+        {
+          "rating_text": "Not rated",
+          "count": 2148,
+          "percentage": 22.49
+        },
+        {
+          "rating_text": "Poor",
+          "count": 186,
+          "percentage": 1.95
+        },
+        {
+          "rating_text": "Average",
+          "count": 3737,
+          "percentage": 39.13
+        },
+        {
+          "rating_text": "Good",
+          "count": 2100,
+          "percentage": 21.99
+        },
+        {
+          "rating_text": "Very Good",
+          "count": 1079,
+          "percentage": 11.3
+        },
+        {
+          "rating_text": "Excellent",
+          "count": 301,
+          "percentage": 3.15
+        }
+      ],
+      "rated_quantiles": {
+        "min": 1.8,
+        "p25": 3.0,
+        "median": 3.4,
+        "p75": 3.8,
+        "p90": 4.2,
+        "max": 4.9
+      }
+    },
+    "top_cuisines": [
+      {
+        "cuisine": "North Indian",
+        "restaurant_count": 3960,
+        "rated_count": 3017,
+        "mean_rating": 3.3,
+        "median_votes": 26.0,
+        "median_cost_inr": 500.0,
+        "online_delivery_pct": 28.84,
+        "share_of_restaurants_pct": 41.46
+      },
+      {
+        "cuisine": "Chinese",
+        "restaurant_count": 2733,
+        "rated_count": 2182,
+        "mean_rating": 3.28,
+        "median_votes": 32.0,
+        "median_cost_inr": 550.0,
+        "online_delivery_pct": 32.53,
+        "share_of_restaurants_pct": 28.61
+      },
+      {
+        "cuisine": "Fast Food",
+        "restaurant_count": 1986,
+        "rated_count": 1563,
+        "mean_rating": 3.26,
+        "median_votes": 26.0,
+        "median_cost_inr": 400.0,
+        "online_delivery_pct": 33.18,
+        "share_of_restaurants_pct": 20.79
+      },
+      {
+        "cuisine": "Mughlai",
+        "restaurant_count": 994,
+        "rated_count": 794,
+        "mean_rating": 3.27,
+        "median_votes": 35.0,
+        "median_cost_inr": 600.0,
+        "online_delivery_pct": 40.24,
+        "share_of_restaurants_pct": 10.41
+      },
+      {
+        "cuisine": "Italian",
+        "restaurant_count": 764,
+        "rated_count": 726,
+        "mean_rating": 3.75,
+        "median_votes": 178.0,
+        "median_cost_inr": 1000.0,
+        "online_delivery_pct": 36.78,
+        "share_of_restaurants_pct": 8.0
+      },
+      {
+        "cuisine": "Bakery",
+        "restaurant_count": 744,
+        "rated_count": 535,
+        "mean_rating": 3.39,
+        "median_votes": 14.0,
+        "median_cost_inr": 350.0,
+        "online_delivery_pct": 25.13,
+        "share_of_restaurants_pct": 7.79
+      },
+      {
+        "cuisine": "Continental",
+        "restaurant_count": 736,
+        "rated_count": 699,
+        "mean_rating": 3.71,
+        "median_votes": 142.0,
+        "median_cost_inr": 1125.0,
+        "online_delivery_pct": 29.21,
+        "share_of_restaurants_pct": 7.71
+      },
+      {
+        "cuisine": "Cafe",
+        "restaurant_count": 703,
+        "rated_count": 634,
+        "mean_rating": 3.68,
+        "median_votes": 74.0,
+        "median_cost_inr": 600.0,
+        "online_delivery_pct": 26.74,
+        "share_of_restaurants_pct": 7.36
+      },
+      {
+        "cuisine": "Desserts",
+        "restaurant_count": 653,
+        "rated_count": 543,
+        "mean_rating": 3.58,
+        "median_votes": 36.0,
+        "median_cost_inr": 400.0,
+        "online_delivery_pct": 30.47,
+        "share_of_restaurants_pct": 6.84
+      },
+      {
+        "cuisine": "South Indian",
+        "restaurant_count": 636,
+        "rated_count": 485,
+        "mean_rating": 3.24,
+        "median_votes": 28.0,
+        "median_cost_inr": 400.0,
+        "online_delivery_pct": 22.01,
+        "share_of_restaurants_pct": 6.66
+      },
+      {
+        "cuisine": "Street Food",
+        "restaurant_count": 562,
+        "rated_count": 403,
+        "mean_rating": 3.29,
+        "median_votes": 15.5,
+        "median_cost_inr": 200.0,
+        "online_delivery_pct": 13.35,
+        "share_of_restaurants_pct": 5.88
+      },
+      {
+        "cuisine": "American",
+        "restaurant_count": 390,
+        "rated_count": 380,
+        "mean_rating": 3.76,
+        "median_votes": 168.0,
+        "median_cost_inr": 1350.0,
+        "online_delivery_pct": 33.33,
+        "share_of_restaurants_pct": 4.08
+      },
+      {
+        "cuisine": "Pizza",
+        "restaurant_count": 381,
+        "rated_count": 328,
+        "mean_rating": 3.39,
+        "median_votes": 78.0,
+        "median_cost_inr": 700.0,
+        "online_delivery_pct": 33.07,
+        "share_of_restaurants_pct": 3.99
+      },
+      {
+        "cuisine": "Mithai",
+        "restaurant_count": 380,
+        "rated_count": 251,
+        "mean_rating": 3.14,
+        "median_votes": 10.0,
+        "median_cost_inr": 200.0,
+        "online_delivery_pct": 9.74,
+        "share_of_restaurants_pct": 3.98
+      },
+      {
+        "cuisine": "Burger",
+        "restaurant_count": 251,
+        "rated_count": 239,
+        "mean_rating": 3.7,
+        "median_votes": 127.0,
+        "median_cost_inr": 600.0,
+        "online_delivery_pct": 45.02,
+        "share_of_restaurants_pct": 2.63
+      }
+    ],
+    "top_cities": [
+      {
+        "City": "New Delhi",
+        "Country": "India",
+        "restaurant_count": 5473,
+        "rated_count": 4048,
+        "mean_rating": 3.3,
+        "median_rating": 3.3,
+        "median_votes": 21.0,
+        "median_cost_inr": 400.0,
+        "online_delivery_pct": 27.21,
+        "table_booking_pct": 13.06,
+        "unrated_pct": 26.04
+      },
+      {
+        "City": "Gurgaon",
+        "Country": "India",
+        "restaurant_count": 1118,
+        "rated_count": 890,
+        "mean_rating": 3.33,
+        "median_rating": 3.3,
+        "median_votes": 27.0,
+        "median_cost_inr": 500.0,
+        "online_delivery_pct": 38.01,
+        "table_booking_pct": 18.25,
+        "unrated_pct": 20.39
+      },
+      {
+        "City": "Noida",
+        "Country": "India",
+        "restaurant_count": 1080,
+        "rated_count": 696,
+        "mean_rating": 3.16,
+        "median_rating": 3.1,
+        "median_votes": 10.5,
+        "median_cost_inr": 450.0,
+        "online_delivery_pct": 33.7,
+        "table_booking_pct": 10.37,
+        "unrated_pct": 35.56
+      },
+      {
+        "City": "Faridabad",
+        "Country": "India",
+        "restaurant_count": 251,
+        "rated_count": 151,
+        "mean_rating": 3.1,
+        "median_rating": 3.0,
+        "median_votes": 7.0,
+        "median_cost_inr": 400.0,
+        "online_delivery_pct": 13.94,
+        "table_booking_pct": 5.98,
+        "unrated_pct": 39.84
+      },
+      {
+        "City": "Ghaziabad",
+        "Country": "India",
+        "restaurant_count": 25,
+        "rated_count": 23,
+        "mean_rating": 3.1,
+        "median_rating": 3.2,
+        "median_votes": 60.0,
+        "median_cost_inr": 500.0,
+        "online_delivery_pct": 40.0,
+        "table_booking_pct": 12.0,
+        "unrated_pct": 8.0
+      },
+      {
+        "City": "Bhubaneshwar",
+        "Country": "India",
+        "restaurant_count": 21,
+        "rated_count": 21,
+        "mean_rating": 3.98,
+        "median_rating": 4.0,
+        "median_votes": 197.0,
+        "median_cost_inr": 500.0,
+        "online_delivery_pct": 0.0,
+        "table_booking_pct": 0.0,
+        "unrated_pct": 0.0
+      },
+      {
+        "City": "Lucknow",
+        "Country": "India",
+        "restaurant_count": 21,
+        "rated_count": 21,
+        "mean_rating": 4.2,
+        "median_rating": 4.2,
+        "median_votes": 288.0,
+        "median_cost_inr": 1000.0,
+        "online_delivery_pct": 0.0,
+        "table_booking_pct": 0.0,
+        "unrated_pct": 0.0
+      },
+      {
+        "City": "Guwahati",
+        "Country": "India",
+        "restaurant_count": 21,
+        "rated_count": 21,
+        "mean_rating": 4.19,
+        "median_rating": 4.1,
+        "median_votes": 222.0,
+        "median_cost_inr": 700.0,
+        "online_delivery_pct": 0.0,
+        "table_booking_pct": 0.0,
+        "unrated_pct": 0.0
+      },
+      {
+        "City": "Ahmedabad",
+        "Country": "India",
+        "restaurant_count": 21,
+        "rated_count": 21,
+        "mean_rating": 4.16,
+        "median_rating": 4.2,
+        "median_votes": 432.0,
+        "median_cost_inr": 900.0,
+        "online_delivery_pct": 52.38,
+        "table_booking_pct": 0.0,
+        "unrated_pct": 0.0
+      },
+      {
+        "City": "Amritsar",
+        "Country": "India",
+        "restaurant_count": 21,
+        "rated_count": 21,
+        "mean_rating": 3.69,
+        "median_rating": 3.6,
+        "median_votes": 104.0,
+        "median_cost_inr": 500.0,
+        "online_delivery_pct": 0.0,
+        "table_booking_pct": 0.0,
+        "unrated_pct": 0.0
+      },
+      {
+        "City": "Abu Dhabi",
+        "Country": "UAE",
+        "restaurant_count": 20,
+        "rated_count": 20,
+        "mean_rating": 4.3,
+        "median_rating": 4.3,
+        "median_votes": 257.0,
+        "median_cost_inr": 3729.0,
+        "online_delivery_pct": 55.0,
+        "table_booking_pct": 30.0,
+        "unrated_pct": 0.0
+      },
+      {
+        "City": "Albany",
+        "Country": "United States",
+        "restaurant_count": 20,
+        "rated_count": 20,
+        "mean_rating": 3.56,
+        "median_rating": 3.5,
+        "median_votes": 57.5,
+        "median_cost_inr": 2075.0,
+        "online_delivery_pct": 0.0,
+        "table_booking_pct": 0.0,
+        "unrated_pct": 0.0
+      },
+      {
+        "City": "Agra",
+        "Country": "India",
+        "restaurant_count": 20,
+        "rated_count": 20,
+        "mean_rating": 3.96,
+        "median_rating": 3.95,
+        "median_votes": 96.0,
+        "median_cost_inr": 900.0,
+        "online_delivery_pct": 0.0,
+        "table_booking_pct": 0.0,
+        "unrated_pct": 0.0
+      },
+      {
+        "City": "Savannah",
+        "Country": "United States",
+        "restaurant_count": 20,
+        "rated_count": 20,
+        "mean_rating": 4.15,
+        "median_rating": 4.15,
+        "median_votes": 714.5,
+        "median_cost_inr": 2075.0,
+        "online_delivery_pct": 0.0,
+        "table_booking_pct": 0.0,
+        "unrated_pct": 0.0
+      },
+      {
+        "City": "Rio de Janeiro",
+        "Country": "Brazil",
+        "restaurant_count": 20,
+        "rated_count": 19,
+        "mean_rating": 4.49,
+        "median_rating": 4.6,
+        "median_votes": 20.0,
+        "median_cost_inr": 1650.0,
+        "online_delivery_pct": 0.0,
+        "table_booking_pct": 0.0,
+        "unrated_pct": 5.0
+      }
+    ],
+    "factors": {
+      "pearson_correlation": {
+        "rating_clean": {
+          "rating_clean": 1.0,
+          "Votes": 0.409,
+          "log_votes": 0.649,
+          "Price range": 0.403,
+          "cost_for_two_inr": 0.311,
+          "cuisine_count": 0.114,
+          "online_delivery_int": -0.073,
+          "table_booking_int": 0.112
+        },
+        "Votes": {
+          "rating_clean": 0.409,
+          "Votes": 1.0,
+          "log_votes": 0.638,
+          "Price range": 0.274,
+          "cost_for_two_inr": 0.166,
+          "cuisine_count": 0.155,
+          "online_delivery_int": 0.025,
+          "table_booking_int": 0.145
+        },
+        "log_votes": {
+          "rating_clean": 0.649,
+          "Votes": 0.638,
+          "log_votes": 1.0,
+          "Price range": 0.462,
+          "cost_for_two_inr": 0.274,
+          "cuisine_count": 0.257,
+          "online_delivery_int": 0.139,
+          "table_booking_int": 0.244
+        },
+        "Price range": {
+          "rating_clean": 0.403,
+          "Votes": 0.274,
+          "log_votes": 0.462,
+          "Price range": 1.0,
+          "cost_for_two_inr": 0.576,
+          "cuisine_count": 0.262,
+          "online_delivery_int": -0.02,
+          "table_booking_int": 0.483
+        },
+        "cost_for_two_inr": {
+          "rating_clean": 0.311,
+          "Votes": 0.166,
+          "log_votes": 0.274,
+          "Price range": 0.576,
+          "cost_for_two_inr": 1.0,
+          "cuisine_count": 0.082,
+          "online_delivery_int": -0.103,
+          "table_booking_int": 0.239
+        },
+        "cuisine_count": {
+          "rating_clean": 0.114,
+          "Votes": 0.155,
+          "log_votes": 0.257,
+          "Price range": 0.262,
+          "cost_for_two_inr": 0.082,
+          "cuisine_count": 1.0,
+          "online_delivery_int": 0.119,
+          "table_booking_int": 0.202
+        },
+        "online_delivery_int": {
+          "rating_clean": -0.073,
+          "Votes": 0.025,
+          "log_votes": 0.139,
+          "Price range": -0.02,
+          "cost_for_two_inr": -0.103,
+          "cuisine_count": 0.119,
+          "online_delivery_int": 1.0,
+          "table_booking_int": 0.065
+        },
+        "table_booking_int": {
+          "rating_clean": 0.112,
+          "Votes": 0.145,
+          "log_votes": 0.244,
+          "Price range": 0.483,
+          "cost_for_two_inr": 0.239,
+          "cuisine_count": 0.202,
+          "online_delivery_int": 0.065,
+          "table_booking_int": 1.0
+        }
+      },
+      "spearman_correlation": {
+        "rating_clean": {
+          "rating_clean": 1.0,
+          "Votes": 0.682,
+          "log_votes": 0.682,
+          "Price range": 0.402,
+          "cost_for_two_inr": 0.43,
+          "cuisine_count": 0.116,
+          "online_delivery_int": -0.039,
+          "table_booking_int": 0.126
+        },
+        "Votes": {
+          "rating_clean": 0.682,
+          "Votes": 1.0,
+          "log_votes": 1.0,
+          "Price range": 0.48,
+          "cost_for_two_inr": 0.525,
+          "cuisine_count": 0.254,
+          "online_delivery_int": 0.152,
+          "table_booking_int": 0.242
+        },
+        "log_votes": {
+          "rating_clean": 0.682,
+          "Votes": 1.0,
+          "log_votes": 1.0,
+          "Price range": 0.48,
+          "cost_for_two_inr": 0.525,
+          "cuisine_count": 0.254,
+          "online_delivery_int": 0.152,
+          "table_booking_int": 0.242
+        },
+        "Price range": {
+          "rating_clean": 0.402,
+          "Votes": 0.48,
+          "log_votes": 0.48,
+          "Price range": 1.0,
+          "cost_for_two_inr": 0.873,
+          "cuisine_count": 0.295,
+          "online_delivery_int": 0.024,
+          "table_booking_int": 0.471
+        },
+        "cost_for_two_inr": {
+          "rating_clean": 0.43,
+          "Votes": 0.525,
+          "log_votes": 0.525,
+          "Price range": 0.873,
+          "cost_for_two_inr": 1.0,
+          "cuisine_count": 0.298,
+          "online_delivery_int": 0.022,
+          "table_booking_int": 0.468
+        },
+        "cuisine_count": {
+          "rating_clean": 0.116,
+          "Votes": 0.254,
+          "log_votes": 0.254,
+          "Price range": 0.295,
+          "cost_for_two_inr": 0.298,
+          "cuisine_count": 1.0,
+          "online_delivery_int": 0.139,
+          "table_booking_int": 0.208
+        },
+        "online_delivery_int": {
+          "rating_clean": -0.039,
+          "Votes": 0.152,
+          "log_votes": 0.152,
+          "Price range": 0.024,
+          "cost_for_two_inr": 0.022,
+          "cuisine_count": 0.139,
+          "online_delivery_int": 1.0,
+          "table_booking_int": 0.065
+        },
+        "table_booking_int": {
+          "rating_clean": 0.126,
+          "Votes": 0.242,
+          "log_votes": 0.242,
+          "Price range": 0.471,
+          "cost_for_two_inr": 0.468,
+          "cuisine_count": 0.208,
+          "online_delivery_int": 0.065,
+          "table_booking_int": 1.0
+        }
+      },
+      "price_range_breakdown": [
+        {
+          "Price range": 1,
+          "restaurant_count": 4444,
+          "rated_count": 2744,
+          "mean_rating": 3.24,
+          "median_votes": 8.0,
+          "median_cost_inr": 300.0,
+          "online_delivery_pct": 15.77,
+          "table_booking_pct": 0.02
+        },
+        {
+          "Price range": 2,
+          "restaurant_count": 3113,
+          "rated_count": 2711,
+          "mean_rating": 3.38,
+          "median_votes": 51.0,
+          "median_cost_inr": 600.0,
+          "online_delivery_pct": 41.31,
+          "table_booking_pct": 7.68
+        },
+        {
+          "Price range": 3,
+          "restaurant_count": 1408,
+          "rated_count": 1373,
+          "mean_rating": 3.78,
+          "median_votes": 199.5,
+          "median_cost_inr": 1300.0,
+          "online_delivery_pct": 29.19,
+          "table_booking_pct": 45.74
+        },
+        {
+          "Price range": 4,
+          "restaurant_count": 586,
+          "rated_count": 575,
+          "mean_rating": 3.89,
+          "median_votes": 171.5,
+          "median_cost_inr": 2500.0,
+          "online_delivery_pct": 9.04,
+          "table_booking_pct": 46.76
+        }
+      ],
+      "online_delivery_overall": [
+        {
+          "Has Online delivery": "No",
+          "restaurant_count": 7100,
+          "unrated_pct": 28.9,
+          "mean_rating_rated": 3.467,
+          "median_rating_rated": 3.4,
+          "median_votes_all": 18.0,
+          "mean_price_range": 1.76,
+          "median_cost_inr": 450.0
+        },
+        {
+          "Has Online delivery": "Yes",
+          "restaurant_count": 2451,
+          "unrated_pct": 3.92,
+          "mean_rating_rated": 3.381,
+          "median_rating_rated": 3.4,
+          "median_votes_all": 79.0,
+          "mean_price_range": 1.92,
+          "median_cost_inr": 600.0
+        }
+      ],
+      "online_delivery_india": [
+        {
+          "Has Online delivery": "No",
+          "restaurant_count": 6229,
+          "unrated_pct": 32.8,
+          "mean_rating_rated": 3.341,
+          "median_rating_rated": 3.3,
+          "median_votes_all": 13.0,
+          "mean_price_range": 1.65,
+          "median_cost_inr": 400.0
+        },
+        {
+          "Has Online delivery": "Yes",
+          "restaurant_count": 2423,
+          "unrated_pct": 3.96,
+          "mean_rating_rated": 3.372,
+          "median_rating_rated": 3.4,
+          "median_votes_all": 77.0,
+          "mean_price_range": 1.91,
+          "median_cost_inr": 600.0
+        }
+      ],
+      "table_booking_impact": [
+        {
+          "Has Table booking": "No",
+          "restaurant_count": 8393,
+          "unrated_pct": 25.03,
+          "mean_rating_rated": 3.414,
+          "median_votes_all": 24.0,
+          "mean_price_range": 1.64,
+          "median_cost_inr": 450.0
+        },
+        {
+          "Has Table booking": "Yes",
+          "restaurant_count": 1158,
+          "unrated_pct": 4.06,
+          "mean_rating_rated": 3.588,
+          "median_votes_all": 152.5,
+          "mean_price_range": 3.03,
+          "median_cost_inr": 1400.0
+        }
+      ],
+      "cuisine_breadth_impact": [
+        {
+          "cuisine_bucket": "1",
+          "restaurant_count": 3394,
+          "mean_rating_rated": 3.404,
+          "median_votes": 12.0,
+          "online_delivery_pct": 15.65
+        },
+        {
+          "cuisine_bucket": "2",
+          "restaurant_count": 3447,
+          "mean_rating_rated": 3.389,
+          "median_votes": 29.0,
+          "online_delivery_pct": 28.34
+        },
+        {
+          "cuisine_bucket": "3",
+          "restaurant_count": 1839,
+          "mean_rating_rated": 3.489,
+          "median_votes": 68.0,
+          "online_delivery_pct": 33.55
+        },
+        {
+          "cuisine_bucket": "4+",
+          "restaurant_count": 862,
+          "mean_rating_rated": 3.606,
+          "median_votes": 150.0,
+          "online_delivery_pct": 37.82
+        }
+      ],
+      "country_delivery_adoption": [
+        {
+          "Country": "India",
+          "restaurant_count": 8652,
+          "online_delivery_pct": 28.01,
+          "mean_rating_rated": 3.35
+        },
+        {
+          "Country": "United States",
+          "restaurant_count": 434,
+          "online_delivery_pct": 0.0,
+          "mean_rating_rated": 4.03
+        },
+        {
+          "Country": "United Kingdom",
+          "restaurant_count": 80,
+          "online_delivery_pct": 0.0,
+          "mean_rating_rated": 4.14
+        },
+        {
+          "Country": "UAE",
+          "restaurant_count": 60,
+          "online_delivery_pct": 46.67,
+          "mean_rating_rated": 4.23
+        },
+        {
+          "Country": "South Africa",
+          "restaurant_count": 60,
+          "online_delivery_pct": 0.0,
+          "mean_rating_rated": 4.21
+        },
+        {
+          "Country": "Brazil",
+          "restaurant_count": 60,
+          "online_delivery_pct": 0.0,
+          "mean_rating_rated": 4.11
+        },
+        {
+          "Country": "New Zealand",
+          "restaurant_count": 40,
+          "online_delivery_pct": 0.0,
+          "mean_rating_rated": 4.26
+        },
+        {
+          "Country": "Turkey",
+          "restaurant_count": 34,
+          "online_delivery_pct": 0.0,
+          "mean_rating_rated": 4.3
+        },
+        {
+          "Country": "Australia",
+          "restaurant_count": 24,
+          "online_delivery_pct": 0.0,
+          "mean_rating_rated": 3.66
+        },
+        {
+          "Country": "Philippines",
+          "restaurant_count": 22,
+          "online_delivery_pct": 0.0,
+          "mean_rating_rated": 4.47
+        },
+        {
+          "Country": "Indonesia",
+          "restaurant_count": 21,
+          "online_delivery_pct": 0.0,
+          "mean_rating_rated": 4.3
+        },
+        {
+          "Country": "Qatar",
+          "restaurant_count": 20,
+          "online_delivery_pct": 0.0,
+          "mean_rating_rated": 4.06
+        },
+        {
+          "Country": "Sri Lanka",
+          "restaurant_count": 20,
+          "online_delivery_pct": 0.0,
+          "mean_rating_rated": 3.87
+        },
+        {
+          "Country": "Singapore",
+          "restaurant_count": 20,
+          "online_delivery_pct": 0.0,
+          "mean_rating_rated": 3.58
+        },
+        {
+          "Country": "Canada",
+          "restaurant_count": 4,
+          "online_delivery_pct": 0.0,
+          "mean_rating_rated": 3.58
+        }
+      ]
+    }
+  }
+}
